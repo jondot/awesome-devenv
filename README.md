@@ -80,6 +80,7 @@ _Note: for an OS specific tool, please do your best to mark with `OSX/WIN/*NIX/L
 * [glances](https://github.com/nicolargo/glances)
 * [nmon](http://nmon.sourceforge.net/pmwiki.php)
 * [gtop](https://github.com/aksakalli/gtop)
+* [devops-registry-status-mcp](https://github.com/theluckystrike/devops-registry-status-mcp) - Live operational status and incident feeds for npm, PyPI, and Atlassian Jira over MCP
 
 
 ## Desktop
