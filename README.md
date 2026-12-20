@@ -90,6 +90,7 @@ _Note: for an OS specific tool, please do your best to mark with `OSX/WIN/*NIX/L
   `/OSX/`
 * [Keycastr](https://github.com/sdeken/keycastr) - show your keys while
   presenting/casting `/OSX/`
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Documentation
 *Tools to document your project*
